@@ -1,0 +1,72 @@
+body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    background-color: #f4f6f9;
+    color: #212529;
+  }
+
+  .app-shell {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .main-content {
+    flex: 1;
+    padding: 1.5rem;
+  }
+
+  .sidebar {
+    background: #1f2937;
+    color: #fff;
+    min-height: calc(100vh - 56px);
+    padding: 1rem 0;
+  }
+  .sidebar a {
+    display: block;
+    color: #d1d5db;
+    padding: 0.65rem 1.25rem;
+    text-decoration: none;
+    border-left: 3px solid transparent;
+  }
+  .sidebar a:hover { background: #374151; color:#fff; }
+  .sidebar a.active { background: #111827; color: #fff; border-left-color: #0d6efd; }
+
+  .auth-card {
+    max-width: 420px;
+    margin: 4rem auto;
+    padding: 2rem;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 8px 24px rgba(0,0,0,.08);
+  }
+
+  .stat-card {
+    border: none;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,.05);
+  }
+  .stat-card .display-6 { font-weight: 700; }
+
+  .page-title {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1.25rem;
+  }
+
+  .badge-role-ADMIN { background:#dc3545; }
+  .badge-role-MANAGER { background:#fd7e14; }
+  .badge-role-COORDINATOR { background:#0d6efd; }
+
+  .status-PENDING { color: #fd7e14; font-weight:600; }
+  .status-APPROVED, .status-PAID { color: #198754; font-weight:600; }
+  .status-REJECTED { color: #dc3545; font-weight:600; }
+
+  .table-card {
+    background:#fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,.05);
+    overflow: hidden;
+  }
+  
